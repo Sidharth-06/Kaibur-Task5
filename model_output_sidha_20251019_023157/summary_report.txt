@@ -1,0 +1,38 @@
+
+Model Training Summary Report
+Generated: 2025-10-19 02:32:01
+User: sidha
+
+DATASET INFORMATION:
+- Total Complaints Loaded: 50,000
+- Valid Complaints After Filtering: 2545
+- Training Samples: 2036
+- Test Samples: 509
+- Number of Features: 1000
+
+CLASS DISTRIBUTION:
+  Credit reporting/repair: 2111 (82.9%)
+  Debt collection: 334 (13.1%)
+  Consumer Loan: 3 (0.1%)
+  Mortgage: 97 (3.8%)
+
+MODEL PERFORMANCE:
+  Naive Bayes: Accuracy=0.8959, Precision=0.8886, Recall=0.8959, F1-Score=0.8865
+  Logistic Regression: Accuracy=0.9037, Precision=0.8962, Recall=0.9037, F1-Score=0.8959
+  SVM (Linear): Accuracy=0.9037, Precision=0.8987, Recall=0.9037, F1-Score=0.9005
+  Random Forest: Accuracy=0.8978, Precision=0.8916, Recall=0.8978, F1-Score=0.8888
+
+BEST MODEL: SVM (Linear)
+- Accuracy: 0.9037 (90.37%)
+- Precision: 0.8987
+- Recall: 0.9037
+- F1-Score: 0.9005
+- Test Predictions: 460/509 correct
+
+PIPELINE STEPS COMPLETED:
+1. Exploratory Data Analysis (EDA)
+2. Text Pre-Processing
+3. Feature Extraction (TF-IDF)
+4. Model Selection & Training
+5. Model Evaluation
+6. Predictions & Validation

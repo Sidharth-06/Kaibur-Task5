@@ -1,0 +1,19 @@
+# Ignore Python cache files
+__pycache__/
+*.py[cod]
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore virtual environment directories
+venv/
+ENV/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+
+
+# Ignore data files
+complaints.csv
